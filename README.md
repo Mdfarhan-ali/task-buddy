@@ -1,42 +1,33 @@
-# TaskBuddy – To-Do Management Application
+# TaskBuddy – Full Stack To-Do Management Application
 
-TaskBuddy is a full-stack To-Do Management Application that helps users organize and manage their daily tasks. It provides a simple interface to create, view, update, and delete tasks.
+TaskBuddy is a full-stack To-Do Management Application designed to help users organize and manage their daily tasks efficiently.
 
-The project was developed to gain practical experience in full-stack development, REST API integration, and database operations.
+The application allows users to create, view, update, and delete tasks through a React-based frontend connected to a Java Spring Boot backend.
 
 ## 🚀 Features
 
 - Create new tasks.
-- View the list of tasks.
+- View all available tasks.
 - Update existing tasks.
 - Delete tasks.
-- Perform CRUD operations through REST APIs.
-- Store task information in a MySQL database.
+- REST API integration.
+- MySQL database integration.
+- Full-stack client-server communication.
 
 ## 🛠️ Tech Stack
 
-**Frontend**
-- React.js
-- JavaScript
-- HTML
-- CSS
+| Technology | Purpose |
+|---|---|
+| Java 21 | Backend programming |
+| Spring Boot | Backend framework |
+| Spring Data JPA | Database operations |
+| React.js | Frontend development |
+| JavaScript | Frontend logic |
+| MySQL | Database |
+| Maven | Backend build tool |
+| Git & GitHub | Version control |
 
-**Backend**
-- Java 21
-- Spring Boot 4.1.1
-- Spring Data JPA
-- REST APIs
-
-**Database**
-- MySQL
-
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Maven
-
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 TaskBuddy/
@@ -47,26 +38,33 @@ TaskBuddy/
 │
 ├── taskbuddy-frontend/
 │   ├── src/
+│   ├── public/
 │   └── package.json
 │
 └── README.md
 ```
 
-## ⚙️ Getting Started
+## ⚙️ Installation and Setup
 
-Follow these steps to run the project locally.
+### Prerequisites
+
+- Java 21 or compatible configured JDK
+- Node.js and npm
+- MySQL
+- Git
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/username/task-buddy.git
+git clone https://github.com/mubarak360/task-buddy.git
+cd task-buddy
 ```
 
 ### 2. Backend Setup
 
-- Open the backend folder.
-- Configure your MySQL database connection in `application.properties`.
-- Run the Spring Boot application.
+- Navigate to the backend directory.
+- Configure your MySQL database credentials in `application.properties`.
+- Run the Spring Boot application using your IDE or Maven.
 
 ### 3. Frontend Setup
 
@@ -82,40 +80,38 @@ Install dependencies:
 npm install
 ```
 
-Start the React application:
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-## 🔗 API Endpoints
+## 🔗 REST API Endpoints
 
-| Method | Endpoint | Description |
+| HTTP Method | Endpoint | Description |
 |---|---|---|
 | GET | `/tasks` | Retrieve all tasks |
-| POST | `/tasks` | Create a new task |
+| POST | `/tasks` | Create a task |
 | PUT | `/tasks/{id}` | Update a task |
 | DELETE | `/tasks/{id}` | Delete a task |
 
-## 🎯 Learning Outcomes
+## 📚 Key Learnings
 
-Through this project, I gained practical experience in:
-
-- Building RESTful APIs using Spring Boot.
-- Connecting a React frontend with a Java backend.
-- Performing CRUD operations using Spring Data JPA.
-- Integrating a MySQL database.
-- Understanding client-server communication.
-- Working with Git and GitHub for version control.
+- Building REST APIs using Spring Boot.
+- Connecting React with a Spring Boot backend.
+- Implementing CRUD operations.
+- Integrating MySQL with Spring Data JPA.
+- Understanding frontend-backend communication.
+- Using Git and GitHub for version control.
 
 ## 👨‍💻 Author
 
 **Your Name**
 
-Java Full Stack Developer | B.Tech Computer Science Graduate
+Java Full Stack Developer
 
-[GitHub](https://github.com/username)
+[GitHub Profile](https://github.com/mubarak360)
 
 ---
 
-*TaskBuddy is a learning project developed to strengthen my full-stack development skills.*
+*Developed as a hands-on full-stack development learning project.*

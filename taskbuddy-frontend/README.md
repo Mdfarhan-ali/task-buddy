@@ -1,16 +1,103 @@
-# React + Vite
+# TaskBuddy – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This repository contains the frontend of TaskBuddy, a To-Do Management Application built using React.js.
 
-Currently, two official plugins are available:
+The frontend provides a user interface for managing tasks and communicates with the Spring Boot backend through REST APIs.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- Create new tasks.
+- Display the task list.
+- Update existing tasks.
+- Delete tasks.
+- Communicate with backend REST APIs.
+- Dynamic user interface using React components.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Vite
+- npm
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📁 Project Structure
+
+```text
+taskbuddy-frontend/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── assets/
+│   └── ...
+│
+├── package.json
+├── package-lock.json
+├── index.html
+└── README.md
+```
+
+*Note: The structure above is illustrative. Your actual folders may differ.*
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mubarak360/task-buddy.git
+```
+
+### 2. Navigate to Frontend
+
+```bash
+cd task-buddy/taskbuddy-frontend
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the Application
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to access the application.
+
+## 🔗 Backend Integration
+
+The frontend communicates with the Java Spring Boot backend through REST API endpoints.
+
+Backend API base URL during local development:
+
+```text
+http://localhost:8080
+```
+
+## 🎯 Learning Outcomes
+
+- Understanding React components and props.
+- Managing application state.
+- Connecting frontend applications with REST APIs.
+- Handling CRUD operations from the user interface.
+- Understanding client-server architecture.
+
+## 👨‍💻 Author
+
+**Your Name**
+
+[GitHub Profile](https://github.com/mubarak360)
+
+---
+
+*Part of the TaskBuddy full-stack development project.*
