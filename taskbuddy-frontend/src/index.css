@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* { box-sizing: border-box; }
+
+html { min-width: 320px; background: #f1f5f9; }
+
+body { min-width: 320px; min-height: 100vh; margin: 0; color: #172033; font-family: "DM Sans", "Segoe UI", sans-serif; background: radial-gradient(circle at 12% 7%, rgba(147,197,253,.48), transparent 27rem), radial-gradient(circle at 88% 88%, rgba(186,230,253,.5), transparent 25rem), #f8fafc; }
+
+#root:has(.dark) { min-height: 100vh; background: radial-gradient(circle at 12% 7%, rgba(30,64,175,.32), transparent 27rem), radial-gradient(circle at 88% 88%, rgba(8,145,178,.2), transparent 25rem), #0b1220; }
