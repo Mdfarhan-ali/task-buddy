@@ -94,7 +94,7 @@ http://localhost:8080
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Mubarak Hussain**
 
 [GitHub Profile](https://github.com/mubarak360)
 

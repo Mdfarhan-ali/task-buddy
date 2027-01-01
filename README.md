@@ -106,7 +106,7 @@ npm run dev
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Mubarak Hussain**
 
 Java Full Stack Developer
 
